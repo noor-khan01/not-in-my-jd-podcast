@@ -18,7 +18,7 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
         // Brand: soft primary pill with a gentle lift
         brand:
-          "rounded-full bg-primary text-primary-foreground font-medium tracking-[0.01em] shadow-[0_10px_30px_-12px_var(--sceptre-deep)] transition-[transform,background-color,box-shadow] duration-300 hover:-translate-y-px hover:bg-primary/90 active:translate-y-0",
+          "rounded-full bg-primary text-primary-foreground font-medium tracking-[0.01em] shadow-[0_12px_30px_-14px_var(--cocoa)] transition-[transform,background-color,box-shadow] duration-300 hover:-translate-y-px hover:bg-primary/90 active:translate-y-0",
         // Brand: quiet bordered pill
         quiet:
           "rounded-full border border-input bg-transparent text-foreground hover:bg-secondary transition-colors duration-300",
