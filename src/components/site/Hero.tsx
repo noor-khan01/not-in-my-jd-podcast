@@ -51,11 +51,7 @@ export function Hero() {
         </h1>
 
         <p className="animate-in fade-in slide-in-from-bottom-3 mt-6 max-w-xl text-base leading-relaxed text-muted-foreground duration-1000 sm:text-lg">
-          A filmed podcast where 2 corporate girls share about the roles nobody has properly
-          defined: product marketing, product management, design, strategy and everything in-between.{"\u00a0"}
-          <br />
-          <br />
-          Be the first to know when episode 1 drops.
+          {`So your job title says one thing. Your actual job says product, marketing, sales enablement, part-time therapist and whoever gets the email when the launch breaks.\n\n\n\nSound familiar?\n\n\n\n\nNot In My JD is a podcast for everyone whose job description stopped being accurate about three weeks into their roles. Each week, two corporate girls pour something, shut the door and ask people in product marketing, product management, design, strategy and every blurry bit in between the question nobody answers on LinkedIn: what do you actually do?\n\nStartups, scale-ups, big corporates, AI-native companies. Same title, wildly different jobs. No frameworks, no “let’s circle back,” no five-step anything. Just the honest version: what they own, what nobody sees, and what nobody warned them about.\n\nPull up a chair. It’s not in the job description, but it’s definitely in the episode.\n`}
         </p>
         <p className="mt-3 font-mono text-[0.7rem] text-muted-foreground/80">{"\n"}</p>
 
