@@ -56,7 +56,7 @@ export function Hero() {
           <WaitlistForm />
         </div>
 
-        <div className="mt-6 space-y-1 text-center text-sm text-muted-foreground">
+        <div className="mt-6 space-y-1 text-center text-sm font-semibold text-muted-foreground">
           <p>
             Available on{" "}
             <a href="#" className="underline-offset-4 transition-colors hover:text-foreground hover:underline">YouTube</a>{" "}
