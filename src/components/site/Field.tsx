@@ -20,7 +20,7 @@ export function Field({ id, label, required, hint, error, className, children }:
         <span>
           {label}
           {required ? (
-            <span aria-hidden="true" className="text-redline">
+            <span aria-hidden="true" className="text-highlight">
               {" "}
               *
             </span>
