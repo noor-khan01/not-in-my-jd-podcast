@@ -55,6 +55,22 @@ export function Hero() {
         <div className="animate-in fade-in slide-in-from-bottom-4 mt-8 w-full duration-1000">
           <WaitlistForm />
         </div>
+
+        <div className="mt-6 space-y-1 text-center text-sm text-muted-foreground">
+          <p>
+            Available on{" "}
+            <a href="#" className="underline-offset-4 transition-colors hover:text-foreground hover:underline">YouTube</a>{" "}
+            and{" "}
+            <a href="#" className="underline-offset-4 transition-colors hover:text-foreground hover:underline">Spotify</a>
+          </p>
+          <p>
+            Follow along on{" "}
+            <a href="#" className="underline-offset-4 transition-colors hover:text-foreground hover:underline">TikTok</a>,{" "}
+            <a href="#" className="underline-offset-4 transition-colors hover:text-foreground hover:underline">Instagram</a>{" "}
+            and{" "}
+            <a href="#" className="underline-offset-4 transition-colors hover:text-foreground hover:underline">LinkedIn</a>
+          </p>
+        </div>
       </div>
 
     </section>
