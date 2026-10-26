@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { SUBSTACK_URL } from "@/config/site";
+import { SectionLabel } from "./BrandMark";
 import { Reveal } from "./Reveal";
 
 const log = ["Naming it", "The brand", "The kit", "The first guests", "The mistakes"];
@@ -15,12 +16,12 @@ export function BuildInPublic() {
       />
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 py-24 sm:px-8 sm:py-32 md:grid-cols-[1.2fr_1fr] md:gap-20">
         <Reveal>
-          <p className="doc-label text-muted-foreground">§ 2 · Follow the build</p>
+          <SectionLabel>Section 2: Follow the build</SectionLabel>
           <h2
             id="build-title"
-            className="font-display mt-5 text-4xl leading-[1.04] text-foreground sm:text-6xl"
+            className="font-display mt-6 text-balance text-4xl font-bold leading-[1.02] text-foreground sm:text-6xl"
           >
-            We&rsquo;re building this <span className="italic text-sand">in public.</span>
+            We&rsquo;re building this <span className="text-dusty">in public.</span>
           </h2>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted-foreground">
             Before a single episode goes out, we&rsquo;re writing up every step: naming it, the
@@ -35,19 +36,19 @@ export function BuildInPublic() {
         </Reveal>
 
         <Reveal delay={150}>
-          <div className="bg-card-ink rounded-2xl border border-border p-6 sm:p-8">
+          <div className="bg-card-ink rounded-xl border border-border p-6 sm:p-8">
             <div className="doc-label flex items-center justify-between border-b border-border pb-4 text-muted-foreground">
               <span>Build log</span>
               <span>Draft</span>
             </div>
-            <ol className="mt-2 divide-y divide-border">
-              {log.map((entry, i) => (
-                <li key={entry} className="flex items-baseline gap-5 py-4">
-                  <span className="font-mono text-xs text-clay">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="font-display text-2xl text-foreground">{entry}</span>
+            <ul className="mt-2 divide-y divide-border">
+              {log.map((entry) => (
+                <li key={entry} className="flex items-center gap-4 py-4">
+                  <span aria-hidden="true" className="mark" />
+                  <span className="text-xl font-medium tracking-[-0.02em] text-foreground">{entry}</span>
                 </li>
               ))}
-            </ol>
+            </ul>
           </div>
         </Reveal>
       </div>

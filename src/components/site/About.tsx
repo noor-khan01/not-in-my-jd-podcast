@@ -1,3 +1,4 @@
+import { SectionLabel } from "./BrandMark";
 import { Reveal } from "./Reveal";
 
 const items = [
@@ -20,14 +21,14 @@ const items = [
 
 export function About() {
   return (
-    <section id="about" aria-labelledby="about-title" className="paper scroll-mt-4">
+    <section id="about" aria-labelledby="about-title" className="rose-field scroll-mt-4">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
         <div className="grid gap-14 md:grid-cols-[1.05fr_1fr] md:gap-20">
           <Reveal>
-            <p className="doc-label text-muted-foreground">§ 1 · About the podcast</p>
+            <SectionLabel>Section 1: About the podcast</SectionLabel>
             <h2
               id="about-title"
-              className="font-display mt-5 text-4xl leading-[1.04] text-foreground sm:text-6xl"
+              className="font-display mt-6 text-balance text-4xl font-bold leading-[1.02] text-foreground sm:text-6xl"
             >
               Every job description ends with the same line.
             </h2>
@@ -38,40 +39,48 @@ export function About() {
             </p>
           </Reveal>
 
-          {/* The job description as a document */}
+          {/* The job description as a printed document */}
           <Reveal delay={150}>
-            <figure className="shadow-paper rounded-2xl border border-border bg-card p-6 sm:p-8">
+            <figure className="paper shadow-paper rotate-[0.6deg] rounded-[6px] p-6 sm:p-8">
               <figcaption className="doc-label flex items-center justify-between border-b border-border pb-4 text-muted-foreground">
                 <span>Job description</span>
                 <span>Ref. NIMJD-001</span>
               </figcaption>
-              <dl className="mt-5 space-y-4 font-mono text-[0.82rem] leading-relaxed text-foreground sm:text-sm">
-                <div className="grid gap-1 sm:grid-cols-[6.5rem_1fr] sm:gap-3">
-                  <dt className="text-muted-foreground">Role</dt>
-                  <dd>
-                    <span className="strike-draw whitespace-nowrap">Product Marketing Manager</span>
-                    <span className="ml-2 font-sans text-xs italic text-redline">it depends</span>
+              <dl className="mt-5 space-y-5 text-[0.95rem] leading-relaxed text-foreground">
+                <div className="grid gap-1 sm:grid-cols-[7rem_1fr] sm:gap-3">
+                  <dt className="doc-label pt-1 text-muted-foreground">Job title</dt>
+                  <dd className="relative pt-7 sm:pt-6">
+                    <span className="font-hand absolute left-0 top-0 -rotate-2 text-[1.35rem] leading-none text-pen">
+                      also: design, strategy, events, the deck…
+                    </span>
+                    <span className="strike-draw whitespace-nowrap font-medium">
+                      Product Marketing Manager
+                    </span>
                   </dd>
                 </div>
-                <div className="grid gap-1 sm:grid-cols-[6.5rem_1fr] sm:gap-3">
-                  <dt className="text-muted-foreground">Reports to</dt>
+                <div className="grid gap-1 sm:grid-cols-[7rem_1fr] sm:gap-3">
+                  <dt className="doc-label pt-1 text-muted-foreground">Reports to</dt>
                   <dd>Head of Product (or Marketing, or both)</dd>
                 </div>
-                <div className="grid gap-1 sm:grid-cols-[6.5rem_1fr] sm:gap-3">
-                  <dt className="text-muted-foreground">Duties</dt>
+                <div className="grid gap-1 sm:grid-cols-[7rem_1fr] sm:gap-3">
+                  <dt className="doc-label pt-1 text-muted-foreground">Duties</dt>
                   <dd>
                     <ul className="space-y-1.5">
-                      <li>Positioning and messaging</li>
-                      <li>Launches, enablement, research</li>
-                      <li>
-                        <span className="strike-draw whitespace-nowrap">and other duties as required</span>
-                      </li>
+                      {["Positioning and messaging", "Launches, enablement, research", "See above"].map(
+                        (d) => (
+                          <li key={d} className="flex items-center gap-3">
+                            <span aria-hidden="true" className="mark w-3" />
+                            {d}
+                          </li>
+                        ),
+                      )}
                     </ul>
                   </dd>
                 </div>
               </dl>
-              <p className="mt-6 border-t border-dashed border-border pt-4 font-sans text-sm italic text-redline">
-                ↳ That last line is the podcast.
+              <p className="doc-label mt-6 flex justify-between border-t border-dashed border-border pt-4 text-muted-foreground">
+                <span>Section 4: Duties and responsibilities</span>
+                <span>p. 1/1</span>
               </p>
             </figure>
           </Reveal>
@@ -80,17 +89,12 @@ export function About() {
         <ol className="mt-20 grid gap-4 sm:gap-5 md:grid-cols-3">
           {items.map((item, i) => (
             <Reveal as="li" key={item.no} delay={i * 120}>
-              <article className="group flex h-full flex-col rounded-2xl border border-border bg-card/70 p-6 transition-colors duration-500 hover:bg-card sm:p-7">
-                <div className="flex items-center justify-between">
-                  <span className="doc-label text-redline">Item {item.no}</span>
-                  <span
-                    aria-hidden="true"
-                    className="flex size-5 items-center justify-center rounded-[4px] border border-input font-mono text-[0.7rem] text-redline"
-                  >
-                    ✓
-                  </span>
-                </div>
-                <h3 className="font-display mt-8 text-3xl leading-tight text-foreground">
+              <article className="flex h-full flex-col rounded-xl border border-border bg-card p-6 transition-colors duration-500 hover:bg-secondary sm:p-7">
+                <span className="doc-label flex items-center gap-3 text-muted-foreground">
+                  <span aria-hidden="true" className="mark" />
+                  Item {item.no}
+                </span>
+                <h3 className="font-display mt-8 text-2xl font-semibold leading-tight text-foreground sm:text-[1.7rem]">
                   {item.title}
                 </h3>
                 <p className="mt-3 leading-relaxed text-muted-foreground">{item.body}</p>
@@ -103,8 +107,8 @@ export function About() {
           <p className="text-muted-foreground">
             On YouTube and Spotify, with clips on Instagram, TikTok and LinkedIn.
           </p>
-          <p className="font-display text-2xl text-foreground">
-            Hosted by <span className="italic">Shei &amp; Noor.</span>
+          <p className="font-display text-xl font-semibold text-foreground">
+            Hosted by Shei &amp; Noor.
           </p>
         </Reveal>
       </div>

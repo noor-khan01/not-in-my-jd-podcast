@@ -54,10 +54,10 @@ export function WaitlistForm() {
       <div className="bg-card-ink rounded-3xl border border-border p-5 backdrop-blur-md sm:p-7">
         {done ? (
           <div role="status" aria-live="polite" className="flex flex-col items-center gap-4 py-6 text-center">
-            <span className="flex size-11 items-center justify-center rounded-full border border-border bg-sceptre-gradient text-cream">
+            <span className="flex size-11 items-center justify-center rounded-full bg-dusty text-ink">
               <Check className="size-5" aria-hidden="true" />
             </span>
-            <p className="font-display text-3xl leading-tight text-foreground">
+            <p className="font-display text-2xl leading-tight text-foreground sm:text-3xl">
               {status === "already" ? "You're already on the list ✨" : "You're on the list."}
             </p>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
