@@ -64,10 +64,15 @@ export function Hero() {
         <div className="animate-in fade-in slide-in-from-bottom-4 mt-8 w-full duration-1000">
           <WaitlistForm />
         </div>
+
+        <p className="mt-8 flex items-center gap-3 text-lg font-semibold tracking-[-0.02em] text-paper sm:text-[1.3rem]">
+          <span aria-hidden="true" className="mark" />
+          Hosted by <span className="text-dusty">Shei &amp; Noor</span>
+        </p>
       </div>
 
       <a
-        href="#about"
+        href="#build"
         className="doc-label relative z-10 mx-auto mb-8 hidden items-center gap-3 text-muted-foreground/70 transition-colors hover:text-foreground sm:flex"
       >
         <span aria-hidden="true" className="mark" />

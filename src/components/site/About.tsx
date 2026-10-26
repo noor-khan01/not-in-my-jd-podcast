@@ -25,7 +25,7 @@ export function About() {
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
         <div className="grid gap-14 md:grid-cols-[1.05fr_1fr] md:gap-20">
           <Reveal>
-            <SectionLabel>Section 1: About the podcast</SectionLabel>
+            <SectionLabel>Section 2: About the podcast</SectionLabel>
             <h2
               id="about-title"
               className="font-display mt-6 text-balance text-4xl font-bold leading-[1.02] text-foreground sm:text-6xl"
@@ -106,9 +106,6 @@ export function About() {
         <Reveal className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-8 sm:flex-row sm:items-center">
           <p className="text-muted-foreground">
             On YouTube and Spotify, with clips on Instagram, TikTok and LinkedIn.
-          </p>
-          <p className="font-display text-xl font-semibold text-foreground">
-            Hosted by Shei &amp; Noor.
           </p>
         </Reveal>
       </div>
