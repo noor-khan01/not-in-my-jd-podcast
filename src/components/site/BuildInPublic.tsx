@@ -24,8 +24,8 @@ export function BuildInPublic() {
             We&rsquo;re building this <span className="text-dusty">in public.</span>
           </h2>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted-foreground">
-            We want to take you along on the journey of how we are thinking about our podcast. In the substack we will cover everyhting from how w e decided on naming, branding&nbsp; to getting out first episode out the door, with no prior experience.
-            <br /><br /><br />
+            We want to take you along on the journey of how we are thinking about our podcast. In the Substack we will cover everything from how we decided on naming, branding, guest list to getting out first episode out the door, all with no prior experience.
+            <br /><br />
             Subscribe on Substack to follow along!
           </p>
           <Button asChild variant="brand" size="xl" className="mt-9">
