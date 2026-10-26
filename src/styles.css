@@ -449,3 +449,8 @@
 .bg-ink-lift {
   background: linear-gradient(180deg, oklch(0.245 0.024 36), oklch(0.27 0.032 34));
 }
+
+/* Printed document lifting off the rose field: a touch more shadow so it pops */
+.rose-solid .shadow-paper {
+  box-shadow: 0 1px 0 0 oklch(1 0 0 / 0.5) inset, 0 30px 60px -30px oklch(0.197 0.016 39.2 / 0.55);
+}
