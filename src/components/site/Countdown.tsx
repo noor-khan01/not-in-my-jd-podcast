@@ -23,10 +23,10 @@ export function Countdown() {
 
   if (!launch) {
     return (
-      <p className="doc-label flex items-center justify-center gap-3 text-muted-foreground">
-        <span aria-hidden="true" className="h-px w-8 bg-border" />
+      <p className="doc-label mx-auto flex max-w-xs items-center justify-center gap-3 text-balance text-muted-foreground sm:max-w-none">
+        <span aria-hidden="true" className="hidden h-px w-8 bg-border sm:block" />
         Episode one: date TBC, sign up to hear first
-        <span aria-hidden="true" className="h-px w-8 bg-border" />
+        <span aria-hidden="true" className="hidden h-px w-8 bg-border sm:block" />
       </p>
     );
   }

@@ -46,25 +46,25 @@ export function About() {
                 <span>Ref. NIMJD-001</span>
               </figcaption>
               <dl className="mt-5 space-y-4 font-mono text-[0.82rem] leading-relaxed text-foreground sm:text-sm">
-                <div className="grid grid-cols-[6.5rem_1fr] gap-3">
+                <div className="grid gap-1 sm:grid-cols-[6.5rem_1fr] sm:gap-3">
                   <dt className="text-muted-foreground">Role</dt>
                   <dd>
-                    <span className="strike-draw">Product Marketing Manager</span>
+                    <span className="strike-draw whitespace-nowrap">Product Marketing Manager</span>
                     <span className="ml-2 font-sans text-xs italic text-redline">it depends</span>
                   </dd>
                 </div>
-                <div className="grid grid-cols-[6.5rem_1fr] gap-3">
+                <div className="grid gap-1 sm:grid-cols-[6.5rem_1fr] sm:gap-3">
                   <dt className="text-muted-foreground">Reports to</dt>
                   <dd>Head of Product (or Marketing, or both)</dd>
                 </div>
-                <div className="grid grid-cols-[6.5rem_1fr] gap-3">
+                <div className="grid gap-1 sm:grid-cols-[6.5rem_1fr] sm:gap-3">
                   <dt className="text-muted-foreground">Duties</dt>
                   <dd>
                     <ul className="space-y-1.5">
                       <li>Positioning and messaging</li>
                       <li>Launches, enablement, research</li>
                       <li>
-                        <span className="strike-draw">and other duties as required</span>
+                        <span className="strike-draw whitespace-nowrap">and other duties as required</span>
                       </li>
                     </ul>
                   </dd>
