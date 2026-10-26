@@ -58,7 +58,7 @@ export function GuestSection() {
   }
 
   return (
-    <section id="guest" aria-labelledby="guest-title" className="paper scroll-mt-4">
+    <section id="guest" aria-labelledby="guest-title" className="rose-field rose-solid scroll-mt-4 border-t border-ink">
       <div className="mx-auto grid max-w-6xl gap-14 px-5 py-24 sm:px-8 sm:py-32 md:grid-cols-[1fr_1.15fr] md:gap-20">
         <Reveal className="md:sticky md:top-12 md:self-start">
           <SectionLabel>SECTION 2: BE A GUEST</SectionLabel>
@@ -84,7 +84,7 @@ export function GuestSection() {
         </Reveal>
 
         <Reveal delay={120}>
-          <div className="shadow-paper rounded-[6px] border border-border bg-card">
+          <div className="paper shadow-paper rounded-[6px] border border-border bg-card">
             <div className="doc-label flex items-center justify-between gap-4 border-b border-border px-6 py-4 text-muted-foreground sm:px-9">
               <span>Form G-1 · Guest application</span>
               <span className="hidden sm:inline">Not in my JD</span>
