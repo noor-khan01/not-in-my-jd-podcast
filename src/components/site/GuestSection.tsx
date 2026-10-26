@@ -61,7 +61,7 @@ export function GuestSection() {
     <section id="guest" aria-labelledby="guest-title" className="paper scroll-mt-4">
       <div className="mx-auto grid max-w-6xl gap-14 px-5 py-24 sm:px-8 sm:py-32 md:grid-cols-[1fr_1.15fr] md:gap-20">
         <Reveal className="md:sticky md:top-12 md:self-start">
-          <SectionLabel>Section 3: Be a guest</SectionLabel>
+          <SectionLabel>SECTION 2: BE A GUEST</SectionLabel>
           <h2
             id="guest-title"
             className="font-display mt-6 text-balance text-4xl font-bold leading-[1.02] text-foreground sm:text-6xl"
