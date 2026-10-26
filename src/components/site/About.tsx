@@ -78,9 +78,9 @@ export function About() {
                   </dd>
                 </div>
               </dl>
-              <p className="doc-label mt-6 flex justify-between border-t border-dashed border-border pt-4 text-muted-foreground">
+              <p className="doc-label mt-6 flex justify-between gap-4 border-t border-dashed border-border pt-4 text-muted-foreground">
                 <span>Section 4: Duties and responsibilities</span>
-                <span>p. 1/1</span>
+                <span className="whitespace-nowrap">p. 1/1</span>
               </p>
             </figure>
           </Reveal>
