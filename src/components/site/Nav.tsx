@@ -14,16 +14,6 @@ export function Nav() {
         </a>
         <ul className="flex items-center gap-4 text-sm text-muted-foreground sm:gap-8">
           <li>
-            <a href="#about" className="transition-colors hover:text-foreground">
-              About
-            </a>
-          </li>
-          <li>
-            <a href="#guest" className="transition-colors hover:text-foreground">
-              Be a guest
-            </a>
-          </li>
-          <li>
             <a
               href={SUBSTACK_URL}
               target="_blank"
@@ -32,6 +22,16 @@ export function Nav() {
             >
               Substack
               <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" className="transition-colors hover:text-foreground">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="#guest" className="transition-colors hover:text-foreground">
+              Be a guest
             </a>
           </li>
         </ul>

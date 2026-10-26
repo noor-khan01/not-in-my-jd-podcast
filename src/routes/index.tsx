@@ -47,8 +47,8 @@ function Index() {
   return (
     <main>
       <Hero />
-      <About />
       <BuildInPublic />
+      <About />
       <GuestSection />
       <Footer />
     </main>
