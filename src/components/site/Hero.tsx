@@ -2,20 +2,6 @@ import { Countdown } from "./Countdown";
 import { Nav } from "./Nav";
 import { WaitlistForm } from "./WaitlistForm";
 
-/** "Not in the ~~Job Description~~ my JD" — the long form being edited, on a paper slip. */
-function RedlineLockup() {
-  return (
-    <p className="paper shadow-slip mt-8 inline-block -rotate-1 rounded-[4px] px-4 pb-2.5 pt-7 text-left sm:px-5 sm:pt-8">
-      <span className="sr-only">Not in my JD (short for Not in the Job Description)</span>
-      <span aria-hidden="true" className="relative block text-[0.95rem] font-medium tracking-[-0.01em] text-foreground sm:text-lg">
-        Not in the <span className="strike-load">Job Description</span>
-        <span className="font-hand hand-load absolute -top-7 right-1 text-[1.6rem] leading-none text-pen sm:-top-8 sm:text-[1.9rem]">
-          my JD
-        </span>
-      </span>
-    </p>
-  );
-}
 
 export function Hero() {
   return (
@@ -39,8 +25,6 @@ export function Hero() {
           </span>
           Launching soon
         </p>
-
-        <RedlineLockup />
 
         <h1
           id="hero-title"
