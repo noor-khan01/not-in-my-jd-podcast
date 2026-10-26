@@ -26,7 +26,7 @@ export function BuildInPublic() {
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted-foreground">
             So, how do you actually start a podcast?
             <br /><br />
-            <span>We&rsquo;re figuring it out as we go&nbsp; and sharing the whole process on Substack. From choosing a name, building a brand to finding guests and finally hitting publish on episode one,&nbsp;we&rsquo;re documenting the entire journey on Substack.<br /><br /><br /><br />Follow along as we share our decision making process, the experiments, the lessons learned.<br /><br /></span>
+            <span>We&rsquo;re figuring it out as we go&nbsp; and sharing the whole process on Substack. From choosing a name, building a brand to finding guests and finally hitting publish on episode one,&nbsp;we&rsquo;re documenting the entire journey on Substack.<br /><br />Follow along as we share our decision making process, the experiments, the lessons learned.<br /><br /></span>
             <p></p>
             <strong></strong>
           </p>
