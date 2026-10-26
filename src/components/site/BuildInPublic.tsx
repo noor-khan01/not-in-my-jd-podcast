@@ -9,7 +9,7 @@ const log = ["Naming it", "The brand", "The kit", "The first guests", "The mista
 
 export function BuildInPublic() {
   return (
-    <section id="build" aria-labelledby="build-title" className="scroll-mt-4 grain relative overflow-hidden">
+    <section id="build" aria-labelledby="build-title" className="bg-ink-lift scroll-mt-4 grain border-t border-border relative overflow-hidden">
       <div
         aria-hidden="true"
         className="bg-glow pointer-events-none absolute -left-40 top-1/2 h-[36rem] w-[48rem] -translate-y-1/2 rounded-full opacity-80 blur-3xl"
