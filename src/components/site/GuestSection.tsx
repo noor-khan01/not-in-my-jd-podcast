@@ -70,9 +70,9 @@ export function GuestSection() {
           </h2>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">
             Ever find yourself doing a job that looks nothing like the one you signed up for?
-            <br /><br /><br />
+            <br /><br />
             We talk to people across startups, scale-ups, corporates and AI-native companies about what their jobs actually entail - the work that never makes it into the JD, the responsibilities nobody warned them about and what the role looks like behind the title.
-            <br /><br /><br />
+            <br /><br />
             Fancy joining us as a guest? Fill out the form and tell us a bit about yourself.
           </p>
           <p className="mt-12 flex flex-col items-start gap-1.5 text-lg text-foreground">
