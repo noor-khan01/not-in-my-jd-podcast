@@ -69,16 +69,17 @@ export function GuestSection() {
             Is your job not in your JD?
           </h2>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">
-            We talk to people across startups, scale-ups, corporates and AI-native companies about
-            what the work actually is. You&rsquo;re here as a person, not a spokesperson: we&rsquo;ll
-            always leave space for the thing <em>you&rsquo;re</em> building on the side, not your
-            company&rsquo;s roadmap.
+            Ever find yourself doing a job that looks nothing like the one you signed up for?
+            <br /><br /><br />
+            We talk to people across startups, scale-ups, corporates and AI-native companies about what their jobs actually entail - the work that never makes it into the JD, the responsibilities nobody warned them about and what the role looks like behind the title.
+            <br /><br /><br />
+            Fancy joining us as a guest? Fill out the form and tell us a bit about yourself.
           </p>
           <p className="mt-12 flex flex-col items-start gap-1.5 text-lg text-foreground">
             <span className="font-hand origin-left -rotate-2 text-[1.6rem] leading-[1.05] text-pen">
-              this is the bit we want to hear about
+              {"\n"}
             </span>
-            <span className="strike-draw">and other duties as required</span>
+            <span className="strike-draw">{"\n"}</span>
           </p>
         </Reveal>
 
