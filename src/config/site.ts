@@ -1,0 +1,25 @@
+/**
+ * Site-wide config for Not in my JD.
+ * Change LAUNCH_DATE to an ISO date string (e.g. "2026-12-01T19:00:00Z") to show the countdown.
+ * While it is null, the countdown is hidden and a "date TBC" line shows instead.
+ */
+export const LAUNCH_DATE: string | null = null;
+
+export const SUBSTACK_URL = "https://notinmyjd.substack.com";
+
+export const CONTACT_EMAIL = "notinmyjd@gmail.com";
+export const HANDLE = "@NotInMyJD";
+export const SITE_URL = "https://notinmyjd.com";
+
+/** The "Join N others" line only appears once the waitlist reaches this many people. */
+export const WAITLIST_COUNT_THRESHOLD = 25;
+
+export const SOCIAL_LINKS = [
+  { name: "Instagram", href: "https://www.instagram.com/notinmyjd" },
+  { name: "TikTok", href: "https://www.tiktok.com/@notinmyjd" },
+  { name: "YouTube", href: "https://www.youtube.com/@NotInMyJD" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/company/notinmyjd" },
+  { name: "X", href: "https://x.com/NotInMyJD" },
+] as const;
+
+export type SocialName = (typeof SOCIAL_LINKS)[number]["name"];

@@ -16,11 +16,18 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        // Brand: soft primary pill with a gentle lift
+        brand:
+          "rounded-full bg-primary text-primary-foreground font-medium tracking-[0.01em] shadow-[0_10px_30px_-12px_var(--sceptre-deep)] transition-[transform,background-color,box-shadow] duration-300 hover:-translate-y-px hover:bg-primary/90 active:translate-y-0",
+        // Brand: quiet bordered pill
+        quiet:
+          "rounded-full border border-input bg-transparent text-foreground hover:bg-secondary transition-colors duration-300",
       },
       size: {
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
+        xl: "h-12 px-7 text-[0.95rem]",
         icon: "h-9 w-9",
       },
     },

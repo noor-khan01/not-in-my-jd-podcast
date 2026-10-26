@@ -1,24 +1,56 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { About } from "@/components/site/About";
+import { BuildInPublic } from "@/components/site/BuildInPublic";
+import { Footer } from "@/components/site/Footer";
+import { GuestSection } from "@/components/site/GuestSection";
+import { Hero } from "@/components/site/Hero";
+import { waitlistCountQuery } from "@/lib/waitlist.functions";
+
+const TITLE = "Not in my JD: Same job title. Completely different job.";
+const DESCRIPTION =
+  "A filmed podcast from London about the roles nobody has properly defined: product marketing, product management, design, strategy and everything in the gaps. Join the waitlist for episode one.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://notinmyjd.com" },
+      { property: "og:site_name", content: "Not in my JD" },
+      { property: "og:locale", content: "en_GB" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESCRIPTION },
+    ],
+  }),
+  loader: ({ context }) => context.queryClient.ensureQueryData(waitlistCountQuery),
   component: Index,
+  errorComponent: ({ error }) => (
+    <div role="alert" className="flex min-h-screen items-center justify-center p-8 text-center">
+      <p className="text-muted-foreground">
+        {error instanceof Error ? error.message : "Something went wrong loading the page."}
+      </p>
+    </div>
+  ),
+  notFoundComponent: () => (
+    <div className="flex min-h-screen items-center justify-center p-8 text-muted-foreground">
+      Page not found.
+    </div>
+  ),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main>
+      <Hero />
+      <About />
+      <BuildInPublic />
+      <GuestSection />
+      <Footer />
+    </main>
   );
 }
