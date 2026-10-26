@@ -177,6 +177,11 @@
   color: var(--foreground);
 }
 
+/* Blush variant of the paper surface (same tokens, blush → paper ground) */
+.paper.blush-field {
+  background-image: linear-gradient(180deg, var(--blush), var(--paper));
+}
+
 /* Dusty rose field — ink does the work */
 .rose-field {
   --background: var(--dusty);
