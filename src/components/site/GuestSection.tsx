@@ -6,7 +6,8 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { supabase } from "@/integrations/supabase/client";
 import { fieldErrors, guestSchema } from "@/lib/schemas";
-import { Field, fieldClass, textareaClass } from "./Field";
+import { Field, lineFieldClass as fieldClass, lineTextareaClass as textareaClass } from "./Field";
+import { SectionLabel } from "./BrandMark";
 import { Reveal } from "./Reveal";
 
 const empty = {
@@ -60,12 +61,12 @@ export function GuestSection() {
     <section id="guest" aria-labelledby="guest-title" className="paper scroll-mt-4">
       <div className="mx-auto grid max-w-6xl gap-14 px-5 py-24 sm:px-8 sm:py-32 md:grid-cols-[1fr_1.15fr] md:gap-20">
         <Reveal className="md:sticky md:top-12 md:self-start">
-          <p className="doc-label text-muted-foreground">§ 3 · Be a guest</p>
+          <SectionLabel>Section 3: Be a guest</SectionLabel>
           <h2
             id="guest-title"
-            className="font-display mt-5 text-4xl leading-[1.04] text-foreground sm:text-6xl"
+            className="font-display mt-6 text-balance text-4xl font-bold leading-[1.02] text-foreground sm:text-6xl"
           >
-            Is your job not in your <span className="italic">JD?</span>
+            Is your job not in your JD?
           </h2>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">
             We talk to people across startups, scale-ups, corporates and AI-native companies about
@@ -73,23 +74,31 @@ export function GuestSection() {
             always leave space for the thing <em>you&rsquo;re</em> building on the side, not your
             company&rsquo;s roadmap.
           </p>
-          <p className="doc-label mt-10 text-muted-foreground">
-            <span className="redline">Spokesperson</span> &nbsp;→&nbsp; Person
+          <p className="relative mt-12 inline-block pt-8 text-lg text-foreground">
+            <span aria-hidden="true" className="font-hand absolute left-0 top-0 -rotate-3 text-[1.5rem] leading-none text-pen">
+              this is the bit we want to hear about
+            </span>
+            <span className="strike-draw">and other duties as required</span>
           </p>
         </Reveal>
 
         <Reveal delay={120}>
-          <div className="shadow-paper rounded-3xl border border-border bg-card p-6 sm:p-9">
+          <div className="shadow-paper rounded-[6px] border border-border bg-card">
+            <div className="doc-label flex items-center justify-between gap-4 border-b border-border px-6 py-4 text-muted-foreground sm:px-9">
+              <span>Form G-1 · Guest application</span>
+              <span className="hidden sm:inline">Not in my JD</span>
+            </div>
+            <div className="p-6 sm:p-9">
             {status === "sent" ? (
               <div
                 role="status"
                 aria-live="polite"
                 className="flex flex-col items-center gap-4 py-16 text-center"
               >
-                <span className="bg-sceptre-gradient flex size-12 items-center justify-center rounded-full text-cream">
+                <span className="flex size-12 items-center justify-center rounded-full bg-dusty text-ink">
                   <Check className="size-5" aria-hidden="true" />
                 </span>
-                <p className="font-display text-3xl leading-tight text-foreground sm:text-4xl">
+                <p className="font-display text-3xl font-bold leading-tight text-foreground sm:text-4xl">
                   Thank you!
                 </p>
                 <p className="max-w-xs leading-relaxed text-muted-foreground">
@@ -100,7 +109,8 @@ export function GuestSection() {
                 </Button>
               </div>
             ) : (
-              <form onSubmit={onSubmit} noValidate className="grid gap-5 sm:grid-cols-2">
+              <form onSubmit={onSubmit} noValidate className="grid gap-x-6 gap-y-6 sm:grid-cols-2">
+                <p className="doc-label text-foreground sm:col-span-2">Part A: About you</p>
                 <Field id="g-full_name" label="Full name" required error={errors.full_name}>
                   <Input
                     id="g-full_name"
@@ -172,6 +182,9 @@ export function GuestSection() {
                     {...a11y("linkedin_url")}
                   />
                 </Field>
+                <p className="doc-label mt-2 border-t border-border pt-6 text-foreground sm:col-span-2">
+                  Part B: Duties not listed
+                </p>
                 <Field
                   id="g-not_in_jd"
                   label="What's in your job that isn't in your JD?"
@@ -229,6 +242,7 @@ export function GuestSection() {
                 </div>
               </form>
             )}
+            </div>
           </div>
         </Reveal>
       </div>

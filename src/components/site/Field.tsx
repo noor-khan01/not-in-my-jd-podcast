@@ -45,3 +45,10 @@ export const fieldClass =
 
 export const textareaClass =
   "min-h-[120px] rounded-xl border-input bg-background/40 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground/70 shadow-none transition-colors focus-visible:border-ring focus-visible:ring-1 focus-visible:ring-ring aria-[invalid=true]:border-destructive";
+
+/** Printed-form fields: underline only, like filling in a paper document. */
+export const lineFieldClass =
+  "h-11 rounded-none border-0 border-b border-input bg-transparent px-0 text-base text-foreground placeholder:text-muted-foreground/60 shadow-none transition-colors focus-visible:border-foreground focus-visible:ring-0 aria-[invalid=true]:border-destructive";
+
+export const lineTextareaClass =
+  "min-h-[112px] rounded-[4px] border border-input bg-background/60 px-3 py-3 text-base text-foreground placeholder:text-muted-foreground/60 shadow-none transition-colors focus-visible:border-foreground focus-visible:ring-0 aria-[invalid=true]:border-destructive";
