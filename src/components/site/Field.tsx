@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 type FieldProps = {
   id: string;
-  label: string;
+  label: ReactNode;
   required?: boolean | undefined;
   hint?: string | undefined;
   error?: string | undefined;
