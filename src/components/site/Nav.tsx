@@ -25,11 +25,6 @@ export function Nav() {
             </a>
           </li>
           <li>
-            <a href="#about" className="transition-colors hover:text-foreground">
-              About
-            </a>
-          </li>
-          <li>
             <a href="#guest" className="transition-colors hover:text-foreground">
               Be a guest
             </a>
