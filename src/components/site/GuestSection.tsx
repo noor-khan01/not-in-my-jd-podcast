@@ -237,7 +237,7 @@ export function GuestSection() {
                         <Loader2 className="animate-spin" aria-hidden="true" /> Sending…
                       </>
                     ) : (
-                      "Put my hand up"
+                      "I want to be a guest"
                     )}
                   </Button>
                 </div>
