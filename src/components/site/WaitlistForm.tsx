@@ -121,7 +121,7 @@ export function WaitlistForm() {
               )}
             </Button>
             <p className="text-center text-xs text-muted-foreground/80">
-              One email when we launch. No spam, no LinkedIn-speak.
+              We’ll only email you when a new episode is live.
             </p>
           </form>
         )}
