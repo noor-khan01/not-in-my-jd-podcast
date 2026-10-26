@@ -50,9 +50,12 @@ export function Hero() {
           <span className="block text-dusty">Completely different job.</span>
         </h1>
 
-        <p className="animate-in fade-in slide-in-from-bottom-3 mt-6 max-w-xl text-base leading-relaxed text-muted-foreground duration-1000 sm:text-lg">
-          {`So your job title says one thing. Your actual job says product, marketing, sales enablement, part-time therapist and whoever gets the email when the launch breaks.\n\n\n\nSound familiar?\n\n\n\n\nNot In My JD is a podcast for everyone whose job description stopped being accurate about three weeks into their roles. Each week, two corporate girls pour something, shut the door and ask people in product marketing, product management, design, strategy and every blurry bit in between the question nobody answers on LinkedIn: what do you actually do?\n\nStartups, scale-ups, big corporates, AI-native companies. Same title, wildly different jobs. No frameworks, no “let’s circle back,” no five-step anything. Just the honest version: what they own, what nobody sees, and what nobody warned them about.\n\nPull up a chair. It’s not in the job description, but it’s definitely in the episode.\n`}
-        </p>
+        <div className="animate-in fade-in slide-in-from-bottom-3 mt-6 max-w-xl space-y-4 text-base leading-relaxed text-muted-foreground duration-1000 sm:text-lg">
+          <p className="text-xl font-semibold tracking-[-0.02em] text-paper sm:text-2xl">“That’s not in my JD.”</p>
+          <p>Ever had this thought whilst rewriting the sales deck at 11pm, naming a feature nobody can agree on and explaining to leadership what you actually do? Again.</p>
+          <p>Welcome to Not In My JD, the podcast for people whose job is genuinely hard to explain. Every week, 2 corporate girls chat with people in product marketing, product, design, strategy and everything in between about what the job is actually like: the scope, the politics and the work that never makes it onto LinkedIn.</p>
+          <p>Because the same job title can mean two completely different things, depending on where you sit. We’re here to unpack why, get into the messy realities of corporate life, and have a laugh along the way.</p>
+        </div>
         <p className="mt-3 font-mono text-[0.7rem] text-muted-foreground/80">{"\n"}</p>
 
         <div className="animate-in fade-in mt-10 w-full duration-1000">
