@@ -27,7 +27,7 @@ export function Hero() {
 
         <h1
           id="hero-title"
-          className="font-display animate-in fade-in slide-in-from-bottom-3 mt-7 text-balance text-[2.9rem] leading-[0.98] text-foreground duration-1000 sm:text-7xl md:text-[5.5rem]"
+          className="font-display animate-in fade-in slide-in-from-bottom-3 mt-7 text-balance text-[2.4rem] leading-[1] min-[420px]:text-[2.8rem] text-foreground duration-1000 sm:text-7xl md:text-[5.5rem]"
         >
           Same job title.
           <br />
