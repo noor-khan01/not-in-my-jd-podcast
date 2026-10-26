@@ -72,7 +72,7 @@ export function Hero() {
       </div>
 
       <a
-        href="#build"
+        href="#about"
         className="doc-label relative z-10 mx-auto mb-8 hidden items-center gap-3 text-muted-foreground/70 transition-colors hover:text-foreground sm:flex"
       >
         <span aria-hidden="true" className="mark" />
