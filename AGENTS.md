@@ -8,3 +8,9 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Launch date, Substack URL, socials and the waitlist-count threshold live in `src/config/site.ts`; components read from there so one edit changes the whole page.
+- Theme tokens live in `src/styles.css`; the default surface is dark ink and the `.paper` class re-scopes the same semantic tokens to the cream surface, so components never hardcode colours.
+- Public forms insert straight from the browser into insert-only tables (RLS: anon INSERT only, no SELECT); the waitlist total is exposed only via the `get_waitlist_count()` security-definer function, so visitors never read rows.
+- Business rules (count threshold, countdown maths) are pure helpers in `src/lib/launch.ts` with tests beside them.
