@@ -49,8 +49,8 @@ export function About() {
               <dl className="mt-5 space-y-5 text-[0.95rem] leading-relaxed text-foreground">
                 <div className="grid gap-1 sm:grid-cols-[7rem_1fr] sm:gap-3">
                   <dt className="doc-label pt-1 text-muted-foreground">Job title</dt>
-                  <dd className="relative pt-7 sm:pt-6">
-                    <span className="font-hand absolute left-0 top-0 -rotate-2 text-[1.35rem] leading-none text-pen">
+                  <dd className="flex flex-col items-start gap-1">
+                    <span className="font-hand origin-left -rotate-1 text-[1.45rem] leading-[1.05] text-pen">
                       also: design, strategy, events, the deck…
                     </span>
                     <span className="strike-draw whitespace-nowrap font-medium">

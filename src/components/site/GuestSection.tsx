@@ -74,8 +74,8 @@ export function GuestSection() {
             always leave space for the thing <em>you&rsquo;re</em> building on the side, not your
             company&rsquo;s roadmap.
           </p>
-          <p className="relative mt-12 inline-block pt-8 text-lg text-foreground">
-            <span aria-hidden="true" className="font-hand absolute left-0 top-0 -rotate-3 text-[1.5rem] leading-none text-pen">
+          <p className="mt-12 flex flex-col items-start gap-1.5 text-lg text-foreground">
+            <span className="font-hand origin-left -rotate-2 text-[1.6rem] leading-[1.05] text-pen">
               this is the bit we want to hear about
             </span>
             <span className="strike-draw">and other duties as required</span>
