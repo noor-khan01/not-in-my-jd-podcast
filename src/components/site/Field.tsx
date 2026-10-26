@@ -21,8 +21,7 @@ export function Field({ id, label, required, hint, error, className, children }:
           {label}
           {required ? (
             <span aria-hidden="true" className="text-highlight">
-              {" "}
-              *
+              {typeof label === "string" ? " *" : null}
             </span>
           ) : null}
           {required ? <span className="sr-only"> (required)</span> : null}
