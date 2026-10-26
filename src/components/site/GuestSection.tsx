@@ -188,7 +188,7 @@ export function GuestSection() {
                 </p>
                 <Field
                   id="g-not_in_jd"
-                  label={<>GIVE US A BRIEF DESCRIPTION ABOUT YOURSELF AND ANYTHING EXCITING YOU'D LIKE TO SHARE IN THE PODCAST</>}
+                  label={<>GIVE US A BRIEF DESCRIPTION ABOUT YOURSELF AND ANYTHING EXCITING YOU'D LIKE TO SHARE IN THE PODCAST&nbsp;*</>}
                   required
                   error={errors.not_in_jd}
                   className="sm:col-span-2"
