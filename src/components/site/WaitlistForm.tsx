@@ -11,12 +11,13 @@ import { waitlistCountQuery } from "@/lib/waitlist.functions";
 import { Field, fieldClass } from "./Field";
 
 type Status = "idle" | "submitting" | "joined" | "already";
+type Errors = Partial<Record<"first_name" | "email" | "form", string>>;
 
 export function WaitlistForm() {
   const queryClient = useQueryClient();
   const { data } = useSuspenseQuery(waitlistCountQuery);
   const [values, setValues] = useState({ first_name: "", email: "" });
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<Status>("idle");
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {

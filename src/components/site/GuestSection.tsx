@@ -20,10 +20,11 @@ const empty = {
 };
 
 type Key = keyof typeof empty;
+type Errors = Partial<Record<Key | "form", string>>;
 
 export function GuestSection() {
   const [values, setValues] = useState(empty);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "sent">("idle");
 
   const set = (key: Key) => (e: { target: { value: string } }) =>
