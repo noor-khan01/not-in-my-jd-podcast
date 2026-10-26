@@ -2,7 +2,6 @@ import { Countdown } from "./Countdown";
 import { Nav } from "./Nav";
 import { WaitlistForm } from "./WaitlistForm";
 
-
 export function Hero() {
   return (
     <section
