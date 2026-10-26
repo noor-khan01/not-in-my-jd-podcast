@@ -41,18 +41,20 @@ export function Hero() {
         </div>
         <p className="mt-3 font-mono text-[0.7rem] text-muted-foreground/80">{"\n"}</p>
 
-        <div className="animate-in fade-in mt-10 w-full duration-1000">
+        <p className="mt-10 flex items-center justify-center gap-3 text-xl font-semibold tracking-[-0.02em] text-paper sm:text-[1.6rem]">
+          <span aria-hidden="true" className="mark" />
+          <span>
+            Hosted by <span className="text-dusty">Shei &amp; Noor</span>
+          </span>
+        </p>
+
+        <div className="animate-in fade-in mt-6 w-full duration-1000">
           <Countdown />
         </div>
 
         <div className="animate-in fade-in slide-in-from-bottom-4 mt-8 w-full duration-1000">
           <WaitlistForm />
         </div>
-
-        <p className="mt-8 flex items-center gap-3 text-lg font-semibold tracking-[-0.02em] text-paper sm:text-[1.3rem]">
-          <span aria-hidden="true" className="mark" />
-          Hosted by <span className="text-dusty">Shei &amp; Noor</span>
-        </p>
       </div>
 
       <a
