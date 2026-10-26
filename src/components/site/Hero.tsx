@@ -36,7 +36,7 @@ export function Hero() {
         <div className="animate-in fade-in slide-in-from-bottom-3 mt-6 max-w-xl space-y-4 text-base leading-relaxed text-muted-foreground duration-1000 sm:text-lg">
           <p className="text-xl font-semibold tracking-[-0.02em] text-paper sm:text-2xl">“That wasn't in my job description.”</p>
           <p>Ever had this thought whilst rewriting the sales deck at 11pm, naming a feature nobody can agree on and explaining to leadership what you actually do? Again.</p>
-          <p>Welcome to Not In My JD, the podcast for people whose job is genuinely hard to explain. Every week, 2 corporate girls chat with people in product marketing, product, design, strategy and everything in between about what the job is actually like: the scope, the politics and the work that never makes it onto LinkedIn.</p>
+          <p>Welcome to Not in my JD, the podcast for people whose job is genuinely hard to explain. Every week, 2 corporate girls chat with people in product marketing, product, design, strategy and everything in between about what the job is actually like: the scope, the politics and the work that never makes it onto LinkedIn.</p>
           <p>Because the same job title can mean two completely different things, depending on where you sit. We’re here to unpack why, get into the messy realities of corporate life, and have a laugh along the way.</p>
         </div>
         <p className="mt-3 font-mono text-[0.7rem] text-muted-foreground/80">{"\n"}</p>
