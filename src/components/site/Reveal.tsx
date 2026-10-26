@@ -4,8 +4,8 @@ import { cn } from "@/lib/utils";
 
 type RevealProps = {
   as?: ElementType;
-  className?: string;
-  delay?: number;
+  className?: string | undefined;
+  delay?: number | undefined;
   children: ReactNode;
 };
 

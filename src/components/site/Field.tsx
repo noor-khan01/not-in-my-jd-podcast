@@ -5,10 +5,10 @@ import { cn } from "@/lib/utils";
 type FieldProps = {
   id: string;
   label: string;
-  required?: boolean;
-  hint?: string;
-  error?: string;
-  className?: string;
+  required?: boolean | undefined;
+  hint?: string | undefined;
+  error?: string | undefined;
+  className?: string | undefined;
   children: ReactNode;
 };
 
