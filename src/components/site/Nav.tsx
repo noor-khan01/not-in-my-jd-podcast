@@ -20,7 +20,7 @@ export function Nav() {
               rel="noopener noreferrer"
               className="transition-colors hover:text-foreground"
             >
-              Substack
+              Join our Substack
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
           </li>
