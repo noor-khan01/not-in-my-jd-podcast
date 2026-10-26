@@ -86,8 +86,8 @@ export function GuestSection() {
         <Reveal delay={120}>
           <div className="paper shadow-paper rounded-[6px] border border-border bg-card">
             <div className="doc-label flex items-center justify-between gap-4 border-b border-border px-6 py-4 text-muted-foreground sm:px-9">
-              <span>Form G-1 · Guest application</span>
-              <span className="hidden sm:inline">Not in my JD</span>
+              <span>APPLT TO BE A GUEST</span>
+              <span className="hidden sm:inline">{"\n"}</span>
             </div>
             <div className="p-6 sm:p-9">
             {status === "sent" ? (
