@@ -50,6 +50,7 @@
 
   /* Brand ramp */
   --color-paper: var(--paper);
+  --color-snow: #fffdfc;
   --color-blush: var(--blush);
   --color-dusty: var(--dusty);
   --color-cocoa: var(--cocoa);

@@ -59,16 +59,16 @@ export function Hero() {
         <div className="mt-6 space-y-1 text-center text-sm font-semibold text-muted-foreground">
           <p>
             Available on{" "}
-            <a href="#" className="text-paper underline-offset-4 transition-colors hover:underline">YouTube</a>{" "}
+            <a href="#" className="text-snow underline-offset-4 transition-colors hover:underline">YouTube</a>{" "}
             and{" "}
-            <a href="#" className="text-paper underline-offset-4 transition-colors hover:underline">Spotify</a>
+            <a href="#" className="text-snow underline-offset-4 transition-colors hover:underline">Spotify</a>
           </p>
           <p>
             Follow along on{" "}
-            <a href="#" className="text-paper underline-offset-4 transition-colors hover:underline">TikTok</a>,{" "}
-            <a href="#" className="text-paper underline-offset-4 transition-colors hover:underline">Instagram</a>{" "}
+            <a href="#" className="text-snow underline-offset-4 transition-colors hover:underline">TikTok</a>,{" "}
+            <a href="#" className="text-snow underline-offset-4 transition-colors hover:underline">Instagram</a>{" "}
             and{" "}
-            <a href="#" className="text-paper underline-offset-4 transition-colors hover:underline">LinkedIn</a>
+            <a href="#" className="text-snow underline-offset-4 transition-colors hover:underline">LinkedIn</a>
           </p>
         </div>
       </div>
