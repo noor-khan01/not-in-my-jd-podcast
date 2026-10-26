@@ -24,9 +24,11 @@ export function BuildInPublic() {
             We&rsquo;re building this <span className="text-dusty">in public.</span>
           </h2>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted-foreground">
-            We want to take you along on the journey of how we are thinking about our podcast. In the Substack we will cover everything from how we decided on naming, branding, guest list to getting out first episode out the door, all with no prior experience.
+            So, how do you actually start a podcast?
             <br /><br />
-            Subscribe on Substack to follow along!
+            <span>We&rsquo;re figuring it out as we go&nbsp; and sharing the whole process on Substack. From choosing a name, building a brand to finding guests and finally hitting publish on episode one,&nbsp;we&rsquo;re documenting the entire journey on Substack.<br /><br /><br /><br />Follow along as we share our decision making process, the experiments, the lessons learned.<br /><br /></span>
+            <p></p>
+            <strong></strong>
           </p>
           <Button asChild variant="brand" size="xl" className="mt-9">
             <a href={SUBSTACK_URL} target="_blank" rel="noopener noreferrer">
