@@ -51,11 +51,13 @@ export function Hero() {
         </h1>
 
         <p className="animate-in fade-in slide-in-from-bottom-3 mt-6 max-w-xl text-base leading-relaxed text-muted-foreground duration-1000 sm:text-lg">
-          A filmed podcast where 2 corporate girlies share about the roles nobody has properly
-          defined: product marketing, product management, design, strategy and everything in
-          between. Be the first to know when episode 1 drops.
+          A filmed podcast where 2 corporate girls share about the roles nobody has properly
+          defined: product marketing, product management, design, strategy and everything in-between.{"\u00a0"}
+          <br />
+          <br />
+          Be the first to know when episode 1 drops.
         </p>
-        <p className="mt-3 font-mono text-[0.7rem] text-muted-foreground/80">JD = job description.</p>
+        <p className="mt-3 font-mono text-[0.7rem] text-muted-foreground/80">{"\n"}</p>
 
         <div className="animate-in fade-in mt-10 w-full duration-1000">
           <Countdown />

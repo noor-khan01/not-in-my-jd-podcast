@@ -105,7 +105,10 @@ export function About() {
 
         <Reveal className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-8 sm:flex-row sm:items-center">
           <p className="text-muted-foreground">
-            On YouTube and Spotify, with clips on Instagram, TikTok and LinkedIn.
+            Avaialble YouTube and Spotify.
+            <br />
+            <br />
+            Follow on LinkedIn, Instagram &amp; TikTok.
           </p>
         </Reveal>
       </div>
