@@ -10,7 +10,7 @@ const log = ["Naming it", "The brand", "The kit", "The first guests", "The mista
 export function BuildInPublic() {
   return (
     <section id="build" aria-labelledby="build-title" className="paper blush-field scroll-mt-4 grain relative overflow-hidden">
-      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 py-24 sm:px-8 sm:py-32 md:grid-cols-[1.2fr_1fr] md:gap-20">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pt-24 pb-16 sm:px-8 sm:pt-32 sm:pb-20 md:grid-cols-[1.2fr_1fr] md:gap-20">
         <Reveal>
           <SectionLabel>Section 1: Follow the build</SectionLabel>
           <h2
