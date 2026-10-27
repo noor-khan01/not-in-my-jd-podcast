@@ -9,10 +9,10 @@ export function Hero() {
       aria-labelledby="hero-title"
       className="bg-hero grain relative flex min-h-[100svh] flex-col overflow-hidden"
     >
-      {/* Slow cocoa glow */}
+      {/* Soft blush → apricot aura behind the headline */}
       <div
         aria-hidden="true"
-        className="bg-glow animate-glow-drift pointer-events-none absolute -top-40 left-1/2 h-[42rem] w-[60rem] -translate-x-1/2 rounded-full blur-3xl"
+        className="bg-aura animate-glow-drift pointer-events-none absolute left-1/2 top-4 h-[30rem] w-[44rem] max-w-[140vw] -translate-x-1/2 rounded-full blur-3xl sm:top-10 sm:h-[36rem] sm:w-[56rem]"
       />
       <Nav />
 

@@ -78,7 +78,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
-      { name: "theme-color", content: "#1c1310" },
+      { name: "theme-color", content: "#2a0e13" },
       { title: "Not in my JD" },
       { name: "description", content: "A filmed podcast about the roles nobody has properly defined." },
       { name: "author", content: "Not in my JD" },
