@@ -4,7 +4,7 @@ import { SocialIcon } from "./SocialIcon";
 
 export function Footer() {
   return (
-    <footer className="grain relative overflow-hidden border-t border-border">
+    <footer className="bg-dark-ground grain relative overflow-hidden border-t border-border">
       <div className="mx-auto max-w-6xl px-5 pb-10 pt-20 sm:px-8">
         <p className="wordmark flex items-center gap-4 text-[3.1rem] leading-none text-foreground sm:gap-6 sm:text-8xl md:text-9xl">
           <BrandMark className="size-10 sm:size-20 md:size-24" />

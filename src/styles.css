@@ -158,11 +158,11 @@
   --chart-3: var(--blush);
   --chart-4: var(--ink-soft);
   --chart-5: var(--paper);
-  --sidebar: var(--ink);
+  --sidebar: var(--burgundy-deep);
   --sidebar-foreground: var(--paper);
   --sidebar-primary: var(--dusty);
   --sidebar-primary-foreground: var(--ink);
-  --sidebar-accent: var(--cocoa);
+  --sidebar-accent: var(--burgundy);
   --sidebar-accent-foreground: var(--paper);
   --sidebar-border: var(--border);
   --sidebar-ring: var(--dusty);
@@ -178,6 +178,8 @@
   --popover-foreground: var(--ink);
   --primary: var(--ink);
   --primary-foreground: var(--paper);
+  --primary-hover: oklch(0.197 0.016 39.2 / 0.9);
+  --primary-shadow: var(--cocoa);
   --secondary: oklch(0.889 0.034 35.9 / 0.5);
   --secondary-foreground: var(--ink);
   --muted: oklch(0.889 0.034 35.9 / 0.4);
@@ -218,6 +220,8 @@
   --popover-foreground: var(--ink);
   --primary: var(--ink);
   --primary-foreground: var(--paper);
+  --primary-hover: oklch(0.197 0.016 39.2 / 0.9);
+  --primary-shadow: var(--cocoa);
   --secondary: oklch(0.197 0.016 39.2 / 0.08);
   --secondary-foreground: var(--ink);
   --muted: oklch(0.197 0.016 39.2 / 0.06);
@@ -374,8 +378,17 @@
   background-image: var(--gradient-hero);
 }
 
+/* Burgundy ground for dark sections (footer etc.) */
+@utility bg-dark-ground {
+  background-image: var(--gradient-dark);
+}
+
 @utility bg-glow {
   background-image: var(--gradient-glow);
+}
+
+@utility bg-aura {
+  background-image: var(--gradient-aura);
 }
 
 @utility bg-card-ink {
@@ -463,10 +476,6 @@
   }
 }
 
-/* Section 1 ground: one step lighter than the hero ink, tonal ink → cocoa */
-.bg-ink-lift {
-  background: linear-gradient(180deg, oklch(0.245 0.024 36), oklch(0.27 0.032 34));
-}
 
 /* Printed document lifting off the rose field: a touch more shadow so it pops */
 .rose-solid .shadow-paper {
