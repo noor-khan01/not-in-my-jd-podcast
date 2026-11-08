@@ -5,7 +5,7 @@
  */
 export const LAUNCH_DATE: string | null = null;
 
-export const SUBSTACK_URL = "https://notinmyjd.substack.com";
+export const SUBSTACK_URL = "https://substack.com/@notinmyjdpodcast";
 
 export const CONTACT_EMAIL = "notinmyjd@gmail.com";
 export const HANDLE = "@NotInMyJD";
