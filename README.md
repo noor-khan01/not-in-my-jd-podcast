@@ -14,7 +14,7 @@ Base the structure on a classic dark "coming soon / waitlist" page: full-viewpor
 
 ## Sections & copy
 1. **Nav (minimal):** wordmark "Not in my JD" left; links: About · Be a guest · Substack.
-2. **Hero:** pill badge "Launching soon · London". Headline: "Same job title. Completely different job." Subhead: "A filmed podcast about the roles nobody has properly defined: product marketing, product management, design, strategy and everything in the gaps. Be the first to know when episode one drops." Then the **waitlist form** (first name, email, button "Join the waitlist"). On success show a friendly inline confirmation ("You're on the list. We'll tell you the minute episode one is out.").
+2. **Hero:** pill badge "Launching soon · London". Headline: "Same job title. Completely different job." Subhead: "A filmed podcast about the roles nobody has properly defined: product marketing, product management, design, strategy and everything in the gaps. Be the first to know when episode one drops." Then the **waitlist form** (first name, email, button "Get episode one first"). On success show a friendly inline confirmation ("You're on the list. We'll tell you the minute episode one is out.").
    - **Countdown:** make it driven by a single `LAUNCH_DATE` constant in config. The launch date is NOT set yet, so default it to `null`, and when null hide the countdown and show the line "Episode one: date TBC, sign up to hear first" in its place.
    - **"Join N others":** show the real count from the database, and hide the line entirely while the count is under 25. Never fake a number.
 3. **About the podcast:** short intro, then three small cards styled like JD line items:
