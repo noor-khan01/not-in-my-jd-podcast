@@ -2,28 +2,34 @@ import { CONTACT_EMAIL, HANDLE, SOCIAL_LINKS } from "@/config/site";
 import { BrandMark } from "./BrandMark";
 import { SocialIcon } from "./SocialIcon";
 
-export function Footer() {
+export function Footer({ questions = false }: { questions?: boolean }) {
   return (
-    <footer className="bg-dark-ground grain relative overflow-hidden border-t border-border">
-      <div className="mx-auto max-w-6xl px-5 pb-10 pt-20 sm:px-8">
-        <p className="wordmark flex items-center gap-4 text-[3.1rem] leading-none text-foreground sm:gap-6 sm:text-8xl md:text-9xl">
-          <BrandMark className="size-10 sm:size-20 md:size-24" />
-          <span>
-            Not in my <span className="text-dusty">JD</span>
-          </span>
+    <footer className="oxblood">
+      <div className="mx-auto max-w-[1200px] px-5 pb-10 pt-20 sm:px-8">
+        <p className="font-display text-4xl sm:text-6xl">
+          See you <em>round the table.</em>
         </p>
-
-        <div className="mt-12 flex flex-col gap-8 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex flex-col gap-2">
-            <p className="font-mono text-sm text-foreground">{HANDLE}</p>
-            <a
-              href={`mailto:${CONTACT_EMAIL}`}
-              className="text-sm text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
-            >
+        <p className="mt-3 font-hand text-3xl text-apricot">Shei &amp; Noor</p>
+        {questions ? (
+          <p className="mt-8 text-lg text-muted-foreground">
+            Questions?{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="font-medium text-butter underline underline-offset-4">
               {CONTACT_EMAIL}
             </a>
+          </p>
+        ) : null}
+
+        <div className="mt-12 flex flex-col gap-8 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-3">
+            <BrandMark className="size-7" />
+            <div>
+              <p className="eyebrow">{HANDLE}</p>
+              <a href="https://notinmyjd.com" className="text-sm text-muted-foreground hover:text-butter">
+                notinmyjd.com
+              </a>
+            </div>
           </div>
-          <ul className="flex items-center gap-2" aria-label="Social media">
+          <ul className="flex flex-wrap items-center gap-2" aria-label="Social media">
             {SOCIAL_LINKS.map((s) => (
               <li key={s.name}>
                 <a
@@ -31,7 +37,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${HANDLE} on ${s.name} (opens in a new tab)`}
-                  className="flex size-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-dusty hover:bg-dusty hover:text-ink"
+                  className="flex size-11 items-center justify-center rounded-full border border-border text-butter transition-colors hover:bg-butter hover:text-oxblood"
                 >
                   <SocialIcon name={s.name} className="size-4" />
                 </a>
@@ -39,10 +45,7 @@ export function Footer() {
             ))}
           </ul>
         </div>
-
-        <p className="doc-label mt-10 text-muted-foreground/80">
-          © 2026 Not in my JD · Made in London
-        </p>
+        <p className="doc-label mt-10 text-muted-foreground">© 2026 Not in my JD · Made in London</p>
       </div>
     </footer>
   );

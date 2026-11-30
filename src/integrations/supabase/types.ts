@@ -50,6 +50,60 @@ export type Database = {
         }
         Relationships: []
       }
+      guest_prep: {
+        Row: {
+          access_needs: string | null
+          created_at: string
+          email: string
+          full_name: string
+          headshot_url: string | null
+          id: string
+          not_in_jd: string
+          off_limits: string | null
+          pronunciation: string | null
+          proud_of: string | null
+          read_pack: boolean
+          role_company: string
+          share_channels: string[]
+          social_handles: string | null
+          win: string | null
+        }
+        Insert: {
+          access_needs?: string | null
+          created_at?: string
+          email: string
+          full_name: string
+          headshot_url?: string | null
+          id?: string
+          not_in_jd: string
+          off_limits?: string | null
+          pronunciation?: string | null
+          proud_of?: string | null
+          read_pack?: boolean
+          role_company: string
+          share_channels?: string[]
+          social_handles?: string | null
+          win?: string | null
+        }
+        Update: {
+          access_needs?: string | null
+          created_at?: string
+          email?: string
+          full_name?: string
+          headshot_url?: string | null
+          id?: string
+          not_in_jd?: string
+          off_limits?: string | null
+          pronunciation?: string | null
+          proud_of?: string | null
+          read_pack?: boolean
+          role_company?: string
+          share_channels?: string[]
+          social_handles?: string | null
+          win?: string | null
+        }
+        Relationships: []
+      }
       waitlist: {
         Row: {
           created_at: string

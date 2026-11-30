@@ -4,6 +4,11 @@ import { BuildInPublic } from "@/components/site/BuildInPublic";
 import { Footer } from "@/components/site/Footer";
 import { GuestSection } from "@/components/site/GuestSection";
 import { Hero } from "@/components/site/Hero";
+import { About } from "@/components/site/About";
+import { FormatSection } from "@/components/site/Format";
+import { HostsSection } from "@/components/site/Hosts";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { SUBSTACK_URL } from "@/config/site";
 import { waitlistCountQuery } from "@/lib/waitlist.functions";
 
 const TITLE = "Not in my JD: Same job title. Completely different job.";
@@ -44,11 +49,26 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
+    <>
+    <SiteHeader
+      items={[
+        { label: "The show", href: "#about" },
+        { label: "Hosts", href: "#hosts" },
+        { label: "Be a guest", href: "#guest" },
+        { label: "Guest pack", to: "/guests" },
+        { label: "Substack", href: SUBSTACK_URL, external: true },
+      ]}
+      cta={{ label: "Join the waitlist", href: "#waitlist" }}
+    />
     <main>
       <Hero />
+      <About />
+      <FormatSection id="format" eyebrow="02 · The format" title={<>Round one table, <em>once a week.</em></>} />
+      <HostsSection eyebrow="03 · Your hosts" title={<>Same title. <em>Very different jobs.</em></>} intro="We're both product marketers in London, with the same job title and almost nothing else in common at work. That's the whole reason the show exists." />
       <BuildInPublic />
       <GuestSection />
-      <Footer />
     </main>
+    <Footer />
+    </>
   );
 }

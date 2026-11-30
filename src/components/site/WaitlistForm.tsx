@@ -51,10 +51,10 @@ export function WaitlistForm() {
 
   return (
     <div className="mx-auto w-full max-w-md">
-      <div className="bg-card-ink rounded-3xl border border-border p-5 backdrop-blur-md sm:p-7">
+      <div className="">
         {done ? (
           <div role="status" aria-live="polite" className="flex flex-col items-center gap-4 py-6 text-center">
-            <span className="flex size-11 items-center justify-center rounded-full bg-dusty text-ink">
+            <span className="flex size-11 items-center justify-center rounded-full bg-oxblood text-butter">
               <Check className="size-5" aria-hidden="true" />
             </span>
             <p className="font-display text-2xl leading-tight text-foreground sm:text-3xl">

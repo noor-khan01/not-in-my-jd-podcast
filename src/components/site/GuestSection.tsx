@@ -7,7 +7,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { supabase } from "@/integrations/supabase/client";
 import { fieldErrors, guestSchema } from "@/lib/schemas";
 import { Field, lineFieldClass as fieldClass, lineTextareaClass as textareaClass } from "./Field";
-import { SectionLabel } from "./BrandMark";
+import { Link } from "@tanstack/react-router";
+import { Eyebrow } from "./BrandMark";
 import { Reveal } from "./Reveal";
 
 const empty = {
@@ -58,10 +59,10 @@ export function GuestSection() {
   }
 
   return (
-    <section id="guest" aria-labelledby="guest-title" className="rose-field rose-solid scroll-mt-4 border-t border-ink">
+    <section id="guest" aria-labelledby="guest-title" className="scroll-mt-20 border-t border-border">
       <div className="mx-auto grid max-w-6xl gap-14 px-5 py-24 sm:px-8 sm:py-32 md:grid-cols-[1fr_1.15fr] md:gap-20">
         <Reveal className="md:sticky md:top-12 md:self-start">
-          <SectionLabel>SECTION 2: BE A GUEST</SectionLabel>
+          <Eyebrow>04 · Be a guest</Eyebrow>
           <h2
             id="guest-title"
             className="font-display mt-6 text-balance text-4xl font-bold leading-[1.02] text-foreground sm:text-6xl"
@@ -75,6 +76,9 @@ export function GuestSection() {
             <br /><br />
             Fancy joining us as a guest? Fill out the form and tell us a bit about yourself.
           </p>
+          <Link to="/guests" className="mt-8 inline-flex min-h-12 items-center rounded-full border-[1.5px] border-oxblood px-6 font-medium text-oxblood hover:bg-secondary">
+            Read the guest briefing pack →
+          </Link>
           <p className="mt-12 flex flex-col items-start gap-1.5 text-lg text-foreground">
             <span className="font-hand origin-left -rotate-2 text-[1.6rem] leading-[1.05] text-pen">
               {"\n"}
@@ -84,7 +88,7 @@ export function GuestSection() {
         </Reveal>
 
         <Reveal delay={120}>
-          <div className="paper shadow-paper rounded-[6px] border border-border bg-card">
+          <div className="rounded-lg bg-cream shadow-card">
             <div className="doc-label flex items-center justify-between gap-4 border-b border-border px-6 py-4 text-muted-foreground sm:px-9">
               <span>APPLY TO BE A GUEST</span>
               <span className="hidden sm:inline">{"\n"}</span>
@@ -96,7 +100,7 @@ export function GuestSection() {
                 aria-live="polite"
                 className="flex flex-col items-center gap-4 py-16 text-center"
               >
-                <span className="flex size-12 items-center justify-center rounded-full bg-dusty text-ink">
+                <span className="flex size-12 items-center justify-center rounded-full bg-oxblood text-butter">
                   <Check className="size-5" aria-hidden="true" />
                 </span>
                 <p className="font-display text-3xl font-bold leading-tight text-foreground sm:text-4xl">

@@ -23,3 +23,6 @@ export const SOCIAL_LINKS = [
 ] as const;
 
 export type SocialName = (typeof SOCIAL_LINKS)[number]["name"];
+
+/** Hero eyebrow on the home page. */
+export const LAUNCH_LABEL = "Launching January 2027 · London";
