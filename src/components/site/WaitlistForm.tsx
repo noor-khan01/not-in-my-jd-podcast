@@ -116,7 +116,7 @@ export function WaitlistForm() {
                 </>
               ) : (
                 <>
-                  Join the waitlist <ArrowRight aria-hidden="true" />
+                  Get episode one first <ArrowRight aria-hidden="true" />
                 </>
               )}
             </Button>
