@@ -1,10 +1,23 @@
 import type { ReactNode } from "react";
 
+import noorPhoto from "@/assets/hosts/noor-headshot.jpg.asset.json";
+import sheiPhoto from "@/assets/hosts/shei-headshot.jpg.asset.json";
+
 import { Eyebrow } from "./BrandMark";
 
 const HOSTS = [
-  { name: "Shei", bio: "Marketer in London. Thinks most problems are positioning problems.", photo: null as string | null },
-  { name: "Noor", bio: "Product marketer. Asks the follow-up question you hoped nobody would ask.", photo: null as string | null },
+  {
+    name: "Shei",
+    bio: "Marketer in London. Thinks most problems are positioning problems.",
+    photo: sheiPhoto.url,
+    alt: "Shei, co-host of Not In My JD",
+  },
+  {
+    name: "Noor",
+    bio: "Product marketer. Asks the follow-up question you hoped nobody would ask.",
+    photo: noorPhoto.url,
+    alt: "Noor, co-host of Not In My JD",
+  },
 ];
 
 export function HostCards() {
@@ -12,17 +25,14 @@ export function HostCards() {
     <ul className="mt-12 grid gap-6 md:grid-cols-2">
       {HOSTS.map((h) => (
         <li key={h.name} className="flex flex-col gap-6 rounded-lg bg-cream p-6 shadow-card sm:flex-row sm:p-7">
-          {h.photo ? (
-            <img src={h.photo} alt={`${h.name}, co-host`} width={150} height={188} className="h-[188px] w-[150px] shrink-0 rounded-md object-cover" />
-          ) : (
-            <div
-              role="img"
-              aria-label={`Photo of ${h.name} coming soon`}
-              className="flex h-[188px] w-[150px] shrink-0 items-center justify-center rounded-md bg-sandshell"
-            >
-              <span className="doc-label text-ink/70">Photo: {h.name}</span>
-            </div>
-          )}
+          <img
+            src={h.photo}
+            alt={h.alt}
+            width={150}
+            height={188}
+            loading="lazy"
+            className="h-[188px] w-[150px] shrink-0 rounded-md object-cover [object-position:center_25%]"
+          />
           <div>
             <p className="font-display text-2xl">
               <em>Hi, I'm</em>
