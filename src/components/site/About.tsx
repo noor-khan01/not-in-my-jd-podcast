@@ -2,12 +2,12 @@ import { Eyebrow } from "./BrandMark";
 import { Reveal } from "./Reveal";
 
 const items = [
-  { no: "01", title: "Job titles lie", body: "The same title means five different jobs depending on where you work." },
+  { no: "01", title: "Job titles can change", body: "The same title means five different jobs depending on where you work." },
   { no: "02", title: "Nobody owns the in-between", body: "The work between product, marketing and design lands on whoever cares most." },
   {
     no: "03",
-    title: "Two friends, one table",
-    body: "In person in London, ~45 minutes, one guest a week. Candid, warm, and a lot less serious than the subject sounds.",
+    title: "Two friends, fun discussions",
+    body: "We film in person in London, with 45 minute episodes and have one guest a week. ",
   },
 ];
 
