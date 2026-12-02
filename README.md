@@ -1,4 +1,4 @@
-# Not In My JD Podcast
+# Not in my JD podcast
 
 Build a single-page pre-launch landing page for a podcast called **Not in my JD** (handle @NotInMyJD, domain notinmyjd.com, contact notinmyjd@gmail.com). Hosts: Shei and Noor. No episodes are out yet: the page's job is to build hype and an audience before launch, in a "build in public" style.
 

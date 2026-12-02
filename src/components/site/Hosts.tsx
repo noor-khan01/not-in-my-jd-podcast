@@ -10,13 +10,13 @@ const HOSTS = [
     name: "Shei",
     bio: "Has worked across Product Design, Product Marketing and Strategy for 10+ years across Ezra, Personio and Banco Sabadell.",
     photo: sheiPhoto.url,
-    alt: "Shei, co-host of Not In My JD",
+    alt: "Shei, co-host of Not in my JD",
   },
   {
     name: "Noor",
     bio: "Has worked in Product Marketing, Growth and Consulting for 9+ years across TikTok, Virgin Media O2, eBay and Deloitte.",
     photo: noorPhoto.url,
-    alt: "Noor, co-host of Not In My JD",
+    alt: "Noor, co-host of Not in my JD",
   },
 ];
 
