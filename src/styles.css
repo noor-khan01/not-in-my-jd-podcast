@@ -49,6 +49,7 @@
   --color-pen: var(--pen);
   --color-cerulean: var(--cerulean);
   --color-sandshell: var(--sandshell);
+  --color-straw: var(--straw);
   --color-apricot: var(--apricot);
   --color-ink: var(--ink);
 }
@@ -64,6 +65,7 @@
   --pen: #840016;
   --cerulean: #a7c0d9;
   --sandshell: #d8ccbb;
+  --straw: #e5d5a2;
   --apricot: #f2a57a;
   --ink: #221c1a;
 
