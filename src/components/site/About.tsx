@@ -17,7 +17,7 @@ export function About() {
       <div className="section-pad mx-auto max-w-[1200px] px-5 sm:px-8">
         <div className="grid gap-12 md:grid-cols-[1.1fr_1fr] md:gap-16">
           <Reveal>
-            <Eyebrow>01 · About the podcast</Eyebrow>
+            <Eyebrow>02 · About the podcast</Eyebrow>
             <h2 id="about-title" className="font-display mt-5 text-balance text-4xl sm:text-5xl">
               Every job description ends with <em>the same line.</em>
             </h2>

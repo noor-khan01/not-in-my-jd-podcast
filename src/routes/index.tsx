@@ -62,9 +62,9 @@ function Index() {
     />
     <main>
       <Hero />
+      <HostsSection compactTop eyebrow="01 · Your hosts" title={<>Same title. <em>Very different jobs.</em></>} intro="We're both product marketers in London, with the same job title and almost nothing else in common at work. That's the whole reason the show exists." />
       <About />
-      <FormatSection id="format" eyebrow="02 · The format" title={<>Round one table, <em>once a week.</em></>} />
-      <HostsSection eyebrow="03 · Your hosts" title={<>Same title. <em>Very different jobs.</em></>} intro="We're both product marketers in London, with the same job title and almost nothing else in common at work. That's the whole reason the show exists." />
+      <FormatSection id="format" eyebrow="03 · The format" title={<>Round one table, <em>once a week.</em></>} />
       <BuildInPublic />
       <GuestSection />
     </main>

@@ -46,10 +46,10 @@ export function HostCards() {
   );
 }
 
-export function HostsSection({ eyebrow, title, intro }: { eyebrow: string; title: ReactNode; intro?: string }) {
+export function HostsSection({ eyebrow, title, intro, compactTop = false }: { eyebrow: string; title: ReactNode; intro?: string; compactTop?: boolean }) {
   return (
     <section id="hosts" aria-labelledby="hosts-title" className="scroll-mt-20">
-      <div className="section-pad mx-auto max-w-[1200px] px-5 sm:px-8">
+      <div className={`section-pad mx-auto max-w-[1200px] px-5 sm:px-8${compactTop ? " pt-4! md:pt-6!" : ""}`}>
         <Eyebrow>{eyebrow}</Eyebrow>
         <h2 id="hosts-title" className="font-display mt-5 text-balance text-4xl sm:text-5xl">
           {title}

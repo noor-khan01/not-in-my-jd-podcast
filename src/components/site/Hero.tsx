@@ -22,9 +22,6 @@ export function Hero() {
             <p>Welcome to Not in my JD, the podcast for people whose job is genuinely hard to explain. Every week, 2 corporate girls chat with people in product marketing, product, design, strategy and everything in between about what the job is actually like: the scope, the politics and the work that never makes it onto LinkedIn.</p>
             <p>Because the same job title can mean two completely different things, depending on where you sit. We’re here to unpack why, get into the messy realities of corporate life, and have a laugh along the way.</p>
           </div>
-          <p className="mt-8 text-xl font-semibold text-ink">
-            Hosted by <span className="text-oxblood">Shei &amp; Noor</span>
-          </p>
         </div>
 
         <div className="lg:pt-10">
