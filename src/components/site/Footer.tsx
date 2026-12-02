@@ -1,5 +1,5 @@
 import { CONTACT_EMAIL, HANDLE, SOCIAL_LINKS } from "@/config/site";
-import { BrandMark } from "./BrandMark";
+import { SiteLogo } from "./BrandMark";
 import { SocialIcon } from "./SocialIcon";
 
 export function Footer({ questions = false }: { questions?: boolean }) {
@@ -21,7 +21,7 @@ export function Footer({ questions = false }: { questions?: boolean }) {
 
         <div className="mt-12 flex flex-col gap-8 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <BrandMark className="size-7" />
+            <SiteLogo tone="butter" className="h-10" />
             <div>
               <p className="eyebrow">{HANDLE}</p>
               <a href="https://notinmyjd.com" className="text-sm text-muted-foreground hover:text-butter">
