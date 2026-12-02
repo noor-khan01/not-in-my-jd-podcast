@@ -59,7 +59,7 @@ function Index() {
         { label: "Guest pack", to: "/guests" },
         { label: "Substack", href: SUBSTACK_URL, external: true },
       ]}
-      cta={{ label: "Join the waitlist", href: "#waitlist" }}
+      cta={{ label: "Get episode one first", href: "#waitlist" }}
     />
     <main>
       <Hero />

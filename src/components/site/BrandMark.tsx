@@ -12,19 +12,34 @@ import { cn } from "@/lib/utils";
  */
 export function SiteLogo({
   tone = "oxblood",
+  decorative = false,
   className,
 }: {
   tone?: "oxblood" | "butter";
+  /** Set when a wordmark next to the logo already names the site, so screen readers don't hear it twice. */
+  decorative?: boolean;
   className?: string | undefined;
 }) {
   return (
     <img
       src={tone === "butter" ? butterLogo.url : logo.url}
-      alt="Not in my JD"
+      alt={decorative ? "" : "Not in my JD"}
       width={223}
       height={315}
       className={cn("h-10 w-auto", className)}
     />
+  );
+}
+
+/**
+ * "Not in my JD" set beside the logo: sentence case in the display serif, with
+ * "in my" in italic berry, the words the logo's caret inserts.
+ */
+export function Wordmark({ className }: { className?: string | undefined }) {
+  return (
+    <span className={cn("font-display whitespace-nowrap text-lg font-bold leading-none text-oxblood sm:text-[1.375rem]", className)}>
+      Not <em className="font-semibold text-vivacious">in my</em> JD
+    </span>
   );
 }
 
