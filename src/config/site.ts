@@ -15,14 +15,19 @@ export const SITE_URL = "https://notinmyjd.com";
 export const WAITLIST_COUNT_THRESHOLD = 25;
 
 export const SOCIAL_LINKS = [
-  { name: "Instagram", href: "https://www.instagram.com/notinmyjd" },
-  { name: "TikTok", href: "https://www.tiktok.com/@notinmyjd" },
+  { name: "Instagram", href: "https://www.instagram.com/notinmyjdpodcast" },
+  { name: "TikTok", href: "https://www.tiktok.com/@notinmyjdpodcast" },
   { name: "YouTube", href: "https://www.youtube.com/@NotInMyJD" },
   { name: "LinkedIn", href: "https://www.linkedin.com/company/notinmyjd" },
   { name: "X", href: "https://x.com/NotInMyJD" },
 ] as const;
 
 export type SocialName = (typeof SOCIAL_LINKS)[number]["name"];
+
+/** Look up a social profile URL by name, e.g. socialHref("TikTok"). */
+export function socialHref(name: SocialName) {
+  return SOCIAL_LINKS.find((s) => s.name === name)?.href ?? "";
+}
 
 /** Hero eyebrow on the home page. */
 export const LAUNCH_LABEL = "Launching January 2027 · London";

@@ -1,9 +1,10 @@
-import { LAUNCH_LABEL } from "@/config/site";
+import { LAUNCH_LABEL, socialHref, SUBSTACK_URL } from "@/config/site";
 import { Eyebrow } from "./BrandMark";
 import { Countdown } from "./Countdown";
 import { WaitlistForm } from "./WaitlistForm";
 
 const link = "font-semibold text-oxblood underline-offset-4 hover:underline";
+const plain = "font-semibold text-oxblood";
 
 export function Hero() {
   return (
@@ -36,11 +37,11 @@ export function Hero() {
           </div>
           <div className="mt-6 space-y-1 text-center text-sm text-muted-foreground">
             <p>
-              Available on <a href="#" className={link}>YouTube</a> and <a href="#" className={link}>Spotify</a>
+              Available on <span className={plain}>YouTube</span> and <span className={plain}>Spotify</span>
             </p>
             <p>
-              Follow along on <a href="#" className={link}>TikTok</a>, <a href="#" className={link}>Instagram</a> and{" "}
-              <a href="#" className={link}>LinkedIn</a>
+              Follow along on <a href={socialHref("TikTok")} target="_blank" rel="noopener noreferrer" className={link}>TikTok</a>, <a href={socialHref("Instagram")} target="_blank" rel="noopener noreferrer" className={link}>Instagram</a> and{" "}
+              <a href={SUBSTACK_URL} target="_blank" rel="noopener noreferrer" className={link}>Substack</a>
             </p>
           </div>
         </div>
