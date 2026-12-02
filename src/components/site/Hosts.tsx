@@ -8,13 +8,13 @@ import { Eyebrow } from "./BrandMark";
 const HOSTS = [
   {
     name: "Shei",
-    bio: "Marketer in London. Thinks most problems are positioning problems.",
+    bio: "Has worked across Product Design, Product Marketing and Strategy for 10+ years across Ezra, Personio and Banco Sabadell.",
     photo: sheiPhoto.url,
     alt: "Shei, co-host of Not In My JD",
   },
   {
     name: "Noor",
-    bio: "Product marketer. Asks the follow-up question you hoped nobody would ask.",
+    bio: "Has worked in Product Marketing, Growth and Consulting for 9+ years across TikTok, Virgin Media O2, eBay and Deloitte.",
     photo: noorPhoto.url,
     alt: "Noor, co-host of Not In My JD",
   },
