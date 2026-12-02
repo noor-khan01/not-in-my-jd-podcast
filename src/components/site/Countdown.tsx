@@ -25,7 +25,7 @@ export function Countdown() {
     return (
       <p className="doc-label mx-auto flex max-w-xs items-center justify-center gap-3 text-balance whitespace-pre-line text-muted-foreground sm:max-w-none">
         <span aria-hidden="true" className="hidden h-px w-8 bg-border sm:block" />
-        {"EPISODE ONE: JAN 2027\n, SIGN UP TO HEAR FIRST"}
+        {"EPISODE ONE: JAN 2027,\nSIGN UP TO HEAR FIRST"}
         <span aria-hidden="true" className="hidden h-px w-8 bg-border sm:block" />
       </p>
     );

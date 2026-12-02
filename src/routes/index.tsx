@@ -8,6 +8,7 @@ import { About } from "@/components/site/About";
 import { FormatSection } from "@/components/site/Format";
 import { HostsSection } from "@/components/site/Hosts";
 import { SiteHeader } from "@/components/site/SiteHeader";
+import { WaitlistSection } from "@/components/site/WaitlistSection";
 import { SUBSTACK_URL } from "@/config/site";
 import { waitlistCountQuery } from "@/lib/waitlist.functions";
 
@@ -63,6 +64,7 @@ function Index() {
     <main>
       <Hero />
       <HostsSection compactTop eyebrow="01 · Your hosts" title={<>Same title. <em>Very different jobs.</em></>} intro="We're both product marketers in London, with the same job title and almost nothing else in common at work. That's the whole reason the show exists." />
+      <WaitlistSection />
       <About />
       <FormatSection id="format" eyebrow="03 · The format" title={<>Round one table, <em>once a week.</em></>} />
       <BuildInPublic />
