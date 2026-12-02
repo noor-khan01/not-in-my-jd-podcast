@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import { SiteLogo } from "./BrandMark";
+import { SiteLogo, Wordmark } from "./BrandMark";
 
 export type NavItem =
   | { label: string; href: string; external?: boolean }
@@ -17,14 +17,15 @@ export function SiteHeader({ items, cta }: Props) {
       <nav aria-label="Main" className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-2 sm:px-8">
         <Link
           to="/"
-          className="flex min-h-11 items-center"
+          className="flex min-h-11 shrink-0 items-center gap-2.5 sm:gap-3"
           aria-label="Not in my JD, back to the top"
           onClick={() => {
             // The router restores a saved scroll position after navigation, so wait for it.
             window.setTimeout(() => window.scrollTo({ top: 0, behavior: "auto" }), 120);
           }}
         >
-          <SiteLogo className="h-9 sm:h-11" />
+          <SiteLogo decorative className="h-9 sm:h-11" />
+          <Wordmark />
         </Link>
         <ul className="hidden items-center gap-6 lg:flex">
           {items.map((item) => (
