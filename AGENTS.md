@@ -14,3 +14,5 @@
 - Theme tokens live in `src/styles.css`; the default surface is ink and the `.paper` and `.rose-field` classes re-scope the same semantic tokens (incl. the surface-aware `strike` colour), so components never hardcode colours.
 - Public forms insert straight from the browser into insert-only tables (RLS: anon INSERT only, no SELECT); the waitlist total is exposed only via the `get_waitlist_count()` security-definer function, so visitors never read rows.
 - Business rules (count threshold, countdown maths) are pure helpers in `src/lib/launch.ts` with tests beside them.
+- Headshot uploads must go to `guest-headshots/uploads/<uuid>.<jpg|jpeg|png|webp|gif>`; the storage insert policy enforces this path so anon uploads cannot collide or overwrite.
+- Public insert policies validate name/email/length in WITH CHECK (mirroring the zod limits in src/lib/schemas.ts); keep both in sync.

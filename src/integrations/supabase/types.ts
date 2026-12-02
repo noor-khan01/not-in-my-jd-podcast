@@ -26,6 +26,7 @@ export type Database = {
           role_title: string
           side_project: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -68,6 +69,7 @@ export type Database = {
           social_handles: string | null
           win: string | null
         }
+        ComputedFields: never
         Insert: {
           access_needs?: string | null
           created_at?: string
@@ -111,6 +113,7 @@ export type Database = {
           first_name: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -130,7 +133,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      get_waitlist_count: { Args: never; Returns: number }
+      get_waitlist_count: { Args: Record<PropertyKey, never>; Returns: number }
     }
     Enums: {
       [_ in never]: never
