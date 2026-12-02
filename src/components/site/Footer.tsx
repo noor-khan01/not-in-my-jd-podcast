@@ -22,12 +22,12 @@ export function Footer({ questions = false }: { questions?: boolean }) {
         <div className="mt-12 flex flex-col gap-8 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             <SiteLogo tone="butter" className="h-10" />
-            <div>
-              <p className="eyebrow">{HANDLE}</p>
-              <a href="https://notinmyjd.com" className="text-sm text-muted-foreground hover:text-butter">
-                notinmyjd.com
+            <p className="eyebrow">
+              Email:{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="underline-offset-4 hover:underline">
+                {CONTACT_EMAIL}
               </a>
-            </div>
+            </p>
           </div>
           <ul className="flex flex-wrap items-center gap-2" aria-label="Social media">
             {SOCIAL_LINKS.map((s) => (
