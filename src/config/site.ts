@@ -16,7 +16,7 @@ export const WAITLIST_COUNT_THRESHOLD = 25;
 
 export const SOCIAL_LINKS = [
   { name: "Instagram", href: "https://www.instagram.com/notinmyjdpodcast" },
-  { name: "TikTok", href: "https://www.tiktok.com/@notinmyjdpodcast" },
+  { name: "TikTok", href: "https://www.tiktok.com/@notinmyjd" },
   { name: "YouTube", href: "https://www.youtube.com/@NotInMyJD" },
   { name: "LinkedIn", href: "https://www.linkedin.com/company/notinmyjd" },
   { name: "X", href: "https://x.com/NotInMyJD" },
