@@ -4,7 +4,7 @@ import { Check, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { supabase } from "@/integrations/supabase/client";
+import { applyGuestFn } from "@/lib/forms.functions";
 import { fieldErrors, guestSchema } from "@/lib/schemas";
 import { Field, lineFieldClass as fieldClass, lineTextareaClass as textareaClass } from "./Field";
 import { Link } from "@tanstack/react-router";
@@ -46,10 +46,9 @@ export function GuestSection() {
     }
     setErrors({});
     setStatus("submitting");
-    const { error } = await supabase
-      .from("guest_applications")
-      .insert({ ...parsed.data, email: parsed.data.email.toLowerCase() });
-    if (error) {
+    // Saves the application and sends the reply + our alert on the server.
+    const result = await applyGuestFn({ data: parsed.data }).catch(() => ({ status: "error" as const }));
+    if (result.status !== "sent") {
       setStatus("idle");
       setErrors({ form: "Something went wrong on our side. Mind trying again in a moment?" });
       return;
