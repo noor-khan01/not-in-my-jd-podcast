@@ -112,6 +112,9 @@ export type Database = {
           email: string
           first_name: string
           id: string
+          unsubscribe_token: string
+          unsubscribed_at: string | null
+          welcome_sent_at: string | null
         }
         ComputedFields: never
         Insert: {
@@ -119,12 +122,18 @@ export type Database = {
           email: string
           first_name: string
           id?: string
+          unsubscribe_token?: string
+          unsubscribed_at?: string | null
+          welcome_sent_at?: string | null
         }
         Update: {
           created_at?: string
           email?: string
           first_name?: string
           id?: string
+          unsubscribe_token?: string
+          unsubscribed_at?: string | null
+          welcome_sent_at?: string | null
         }
         Relationships: []
       }
