@@ -244,6 +244,9 @@ export function GuestSection() {
                       "I want to be a guest"
                     )}
                   </Button>
+                  <p className="mt-4 text-xs">
+                    <Link to="/privacy" className="text-muted-foreground underline underline-offset-4 hover:text-oxblood">How we use your details</Link>
+                  </p>
                 </div>
               </form>
             )}

@@ -4,7 +4,7 @@ import { SiteLogo, Wordmark } from "./BrandMark";
 
 export type NavItem =
   | { label: string; href: string; external?: boolean }
-  | { label: string; to: "/guests" | "/" };
+  | { label: string; to: "/guests" | "/" | "/privacy" };
 
 type Props = { items: NavItem[]; cta: { label: string; href: string } };
 

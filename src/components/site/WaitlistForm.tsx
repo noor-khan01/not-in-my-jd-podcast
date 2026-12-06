@@ -8,6 +8,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { shouldShowWaitlistCount } from "@/lib/launch";
 import { fieldErrors, waitlistSchema } from "@/lib/schemas";
 import { waitlistCountQuery } from "@/lib/waitlist.functions";
+import { Link } from "@tanstack/react-router";
 import { Field, fieldClass } from "./Field";
 
 type Status = "idle" | "submitting" | "joined" | "already";
@@ -122,6 +123,9 @@ export function WaitlistForm() {
             </Button>
             <p className="text-center text-xs text-muted-foreground/80">
               We’ll only email you when a new episode is live.
+            </p>
+            <p className="text-center text-xs">
+              <Link to="/privacy" className="text-muted-foreground underline underline-offset-4 hover:text-oxblood">How we use your details</Link>
             </p>
           </form>
         )}
