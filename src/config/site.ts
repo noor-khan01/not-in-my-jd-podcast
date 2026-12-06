@@ -11,6 +11,13 @@ export const CONTACT_EMAIL = "notinmyjd@gmail.com";
 export const HANDLE = "@NotInMyJD";
 export const SITE_URL = "https://notinmyjd.com";
 
+/**
+ * Base URL for links inside emails (e.g. unsubscribe). Points at the Lovable address
+ * until notinmyjd.com is connected to the site, so the links always work.
+ * Switch to SITE_URL once the custom domain is live.
+ */
+export const EMAIL_LINK_BASE = "https://not-in-my-jd-podcast.lovable.app";
+
 /** The "Join N others" line only appears once the waitlist reaches this many people. */
 export const WAITLIST_COUNT_THRESHOLD = 25;
 

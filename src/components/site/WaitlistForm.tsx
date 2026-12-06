@@ -4,7 +4,7 @@ import { ArrowRight, Check, Loader2 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { supabase } from "@/integrations/supabase/client";
+import { joinWaitlistFn } from "@/lib/forms.functions";
 import { shouldShowWaitlistCount } from "@/lib/launch";
 import { fieldErrors, waitlistSchema } from "@/lib/schemas";
 import { waitlistCountQuery } from "@/lib/waitlist.functions";
@@ -30,12 +30,10 @@ export function WaitlistForm() {
     }
     setErrors({});
     setStatus("submitting");
-    const { error } = await supabase.from("waitlist").insert({
-      first_name: parsed.data.first_name,
-      email: parsed.data.email.toLowerCase(),
-    });
-    if (error) {
-      if (error.code === "23505") {
+    // Saves the sign-up and sends the welcome email + our alert on the server.
+    const result = await joinWaitlistFn({ data: parsed.data }).catch(() => ({ status: "error" as const }));
+    if (result.status !== "joined") {
+      if (result.status === "already") {
         setStatus("already");
         return;
       }

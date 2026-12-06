@@ -1,4 +1,4 @@
-import { SITE_URL, SOCIAL_LINKS, SUBSTACK_URL } from "@/config/site";
+import { EMAIL_LINK_BASE, SITE_URL, SOCIAL_LINKS, SUBSTACK_URL } from "@/config/site";
 
 const FROM = "Shei & Noor <hello@notinmyjd.com>";
 const REPLY_TO = "notinmyjd@gmail.com";
@@ -43,17 +43,17 @@ const a = (url: string, text: string) => `<a href="${escapeHtml(url)}" style="co
 const sign = `<p style="font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:18px;margin:24px 0 0;">Shei &amp; Noor</p>`;
 
 export function unsubscribeUrl(token: string) {
-  return `${SITE_URL}/unsubscribe?token=${encodeURIComponent(token)}`;
+  return `${EMAIL_LINK_BASE}/unsubscribe?token=${encodeURIComponent(token)}`;
 }
 
 export function welcomeEmail(firstName: string, token: string) {
   const unsub = unsubscribeUrl(token);
   const html = letter(
-    "Thanks for joining us.",
+    "Thanks for joining us before episode one.",
     greet(firstName) +
       p("Thanks for joining the waitlist for Not in my Job Description (Not in my JD for short).") +
       p("We're Shei and Noor, the hosts of Not in my JD podcast and every week we'll chat with people in product marketing, product, design, strategy and everything in between about what their job is actually like: the scope, the politics and the work that never makes it onto LinkedIn.") +
-      p(`You'll be the first to know when our episodes are out. Until then, we're building the whole thing in public on ${a(SUBSTACK_URL, "Substack")}, ${a(href("TikTok"), "TikTok")} and ${a(href("Instagram"), "Instagram")} if you want to follow along.`) +
+      p(`You'll be the first to know when episode one is out. Until then, we're building the whole thing in public on ${a(SUBSTACK_URL, "Substack")}, ${a(href("TikTok"), "TikTok")} and ${a(href("Instagram"), "Instagram")} if you want to follow along.`) +
       p("And if you've ever thought &ldquo;that wasn't in my job description&rdquo;, just hit reply and tell us. It might end up on the show.") +
       sign +
       `<p style="margin:40px 0 0;font-size:12px;color:#4f0d0d;opacity:.7;">You're getting this because you joined the waitlist at notinmyjd.com. ${a(unsub, "Unsubscribe")} anytime.</p>`,
@@ -64,7 +64,7 @@ Thanks for joining the waitlist for Not in my Job Description (Not in my JD for 
 
 We're Shei and Noor, the hosts of Not in my JD podcast and every week we'll chat with people in product marketing, product, design, strategy and everything in between about what their job is actually like: the scope, the politics and the work that never makes it onto LinkedIn.
 
-You'll be the first to know when our episodes are out. Until then, we're building the whole thing in public on Substack (${SUBSTACK_URL}), TikTok (${href("TikTok")}) and Instagram (${href("Instagram")}) if you want to follow along.
+You'll be the first to know when episode one is out. Until then, we're building the whole thing in public on Substack (${SUBSTACK_URL}), TikTok (${href("TikTok")}) and Instagram (${href("Instagram")}) if you want to follow along.
 
 And if you've ever thought "that wasn't in my job description", just hit reply and tell us. It might end up on the show.
 

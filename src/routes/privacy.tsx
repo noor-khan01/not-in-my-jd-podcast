@@ -23,7 +23,7 @@ export const Route = createFileRoute("/privacy")({
 function Privacy() {
   return (
     <>
-      <SiteHeader items={[{ label: "Home", to: "/" }]} cta={{ label: "Join the waitlist", href: "/#waitlist" }} />
+      <SiteHeader items={[{ label: "Home", to: "/" }]} cta={{ label: "Get episode one first", href: "/#waitlist" }} />
       <main className="section-pad mx-auto max-w-2xl px-5 sm:px-8">
         <Eyebrow>Privacy</Eyebrow>
         <h1 className="font-display mt-5 text-4xl font-bold leading-[1.05] text-foreground sm:text-6xl">
